@@ -13,7 +13,7 @@ System.out.println("elements of l1:"+l1);
 System.out.println("search for Btech:"+l1.contains("Btech"));
 System.out.println("Search for l2 in l1:"+l1.containsAll(l2));
 System.out.println("check whether l1 and l2 are equal :"+l1.equals(l2));
-System.out.println("check is l1 empty:"+l1.isEmpty());
+System.out.println("check is l1 empty:"+l1.isEmpty());// used for empty the list
 System.out.println("size of l1:"+l1.size());
 System.out.println("hashcode os l1:"+l1.hashCode());
 l1.remove(0);
